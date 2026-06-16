@@ -2,6 +2,8 @@
 
 A personalized, account-based gym diary and performance tracking app built with **Next.js**, **Tailwind CSS**, **shadcn/ui**, and **Supabase**.
 
+Production deploys automatically on push to `main` via [Vercel](https://gym-diary-delta.vercel.app).
+
 ## Features
 
 - **Authentication** — Sign up, sign in, and sign out via Supabase Auth
